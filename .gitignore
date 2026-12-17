@@ -1,0 +1,18 @@
+# Compilados y archivos temporales de Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Bases de datos locales generadas al ejecutar
+*.db
+*.db-journal
+*.mdf
+*.ldf
+
+# Registros
+*.log
+
+# Archivos comprimidos sueltos
+*.zip

@@ -1,0 +1,9 @@
+﻿-- Estructura simplificada para almacenamiento local rápido
+CREATE TABLE TransaccionesPendientes (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    TipoObjeto TEXT, -- "Factura", "Movimiento", "Cierre"
+    DatosJson TEXT,  -- El objeto serializado
+    FechaRegistro DATETIME DEFAULT CURRENT_TIMESTAMP,
+    Estado TEXT DEFAULT 'PENDIENTE' -- PENDIENTE, SINCRONIZADO
+);
+
